@@ -1,0 +1,157 @@
+/* Mengatur font dan warna dasar untuk seluruh halaman */
+body {
+  font-family: Arial, sans-serif; /* Jenis font */
+  background-image: url(Mentahan/abstract-blue-background-simple-design-for-your-website-free-vector.jpg); /* Warna latar belakang halaman */
+  color: #ffffff; /* Warna teks */
+  margin: 20px; /* Jarak dari tepi browser */
+}
+
+/* Mengatur style untuk setiap div agar ada jarak antar bagian */
+div {
+  backdrop-filter: blur(8px); /* Efek blur pada latar belakang */
+  -webkit-backdrop-filter: blur(5px); /* Prefix untuk Safari */
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Style untuk judul h1 */
+h1 {
+  color: #ffffff; /* Warna biru tua */
+  font-size: 24px; /* Ukuran font */
+  margin-bottom: 10px;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif; /* Jarak bawah */
+}
+
+/* Style untuk paragraf */
+p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: white; /* Jarak antar baris */
+}
+
+/* Style untuk gambar */
+img {
+  display: block; /* Membuat gambar menjadi blok agar mudah diatur */
+  margin-top: 10px;
+  border-radius: 10px; /* Membuat sudut gambar melengkung */
+}
+
+/* Style untuk ordered list (ol) */
+ol {
+  padding-left: 20px; /* Jarak kiri */
+  color: #ffffff; /* Warna teks */
+}
+
+/* Style untuk unordered list (ul) */
+ul {
+  padding-left: 20px;
+  color: #ffffff;
+}
+
+/* Style untuk list item (li) */
+li {
+  margin-bottom: 5px; /* Jarak bawah antar item */
+}
+
+/* Style untuk audio dan video */
+audio,
+video {
+  margin-top: 10px;
+  border-radius: 8px;
+  width: 100%; /* Membuat audio/video memenuhi lebar div */
+  max-width: 400px; /* Maksimal lebar */
+}
+
+/* Style untuk link */
+a {
+  color: #2980b9; /* Warna biru */
+  text-decoration: none; /* Menghilangkan garis bawah */
+}
+
+a:hover {
+  text-decoration: underline; /* Garis bawah saat hover */
+}
+
+/* Style untuk form */
+form {
+  margin-top: 10px;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  color: white;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+label {
+  display: inline-block;
+  width: 70px; /* Lebar label agar rapi */
+  font-weight: bold;
+  color: white;
+}
+
+input[type="text"],
+input[type="email"] {
+  padding: 5px;
+  width: 200px;
+  border: 2px solid #000000;
+  border-radius: 70px;
+}
+
+input[type="submit"] {
+  margin-top: 10px;
+  padding: 8px 15px;
+  background-color: #27ae60; /* Warna hijau */
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #219150; /* Warna hijau lebih gelap saat hover */
+}
+
+/* Style untuk tabel */
+table {
+  width: 100%;
+  border-collapse: collapse; /* Menghilangkan jarak antar border */
+  margin-top: 10px;
+}
+
+th,
+td {
+  border: 1px solid #ffffff; /* Border abu-abu */
+  padding: 8px;
+  text-align: left;
+  color: white;
+  font-family: "Courier New", Courier, monospace;
+}
+
+th {
+  background-color: #000000; /* Warna biru untuk header */
+  color: white;
+}
+
+/* Responsive: membuat tampilan lebih baik di layar kecil */
+@media (max-width: 600px) {
+  body {
+    margin: 10px;
+  }
+
+  input[type="text"],
+  input[type="email"] {
+    width: 100%;
+  }
+
+  audio,
+  video {
+    max-width: 100%;
+  }
+}
